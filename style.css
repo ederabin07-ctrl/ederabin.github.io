@@ -142,7 +142,6 @@ header {
   transition:outline-color 0.25s;
 }
 .thumb.active img { outline-color:#fff; }
-.thumb-cover { width:100%; }
 .thumb-ai {
   position:absolute; top:8px; right:8px;
   padding:4px 6px; border-radius:3px;
@@ -298,7 +297,6 @@ body:has(#view-hero.active) footer { display:none; }
     aspect-ratio:16/9;
     object-fit:cover;
   }
-  .thumb-cover img { aspect-ratio:9/16; }
   /* фиксированная высота подписи — обложки больше не сдвигаются */
   .thumb-label {
     min-height:3.2em;
