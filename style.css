@@ -144,11 +144,10 @@ header {
 .thumb.active img { outline-color:#fff; }
 .thumb-cover { width:100%; }
 .thumb-ai {
-  position:absolute; top:0.65rem; right:0.65rem;
-  padding:0.23rem 0.45rem;
-  border:1px solid #b9a2ff; border-radius:4px;
-  background:#251b3b; color:#e4d8ff;
-  font-size:0.66rem; font-weight:600; letter-spacing:0.08em;
+  position:absolute; top:8px; right:8px;
+  padding:4px 6px; border-radius:3px;
+  background:#151515; color:#fff;
+  font-size:11px; font-weight:600; line-height:1.15; letter-spacing:0.08em;
 }
 .thumb-label {
   display:block; margin-top:0.6rem;
