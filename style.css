@@ -125,6 +125,7 @@ header {
 .strip::-webkit-scrollbar-thumb { background:#333; border-radius:3px; }
 
 .thumb {
+  position:relative;
   flex:0 0 340px;
   background:none; border:none; padding:0;
   cursor:pointer; text-align:left;
@@ -134,33 +135,14 @@ header {
   flex-direction:column;
 }
 .thumb:hover { transform:translateY(-3px); }
-.thumb img,
-.thumb-placeholder {
+.thumb img {
   width:100%; aspect-ratio:16/9; object-fit:cover;
   border-radius:4px; display:block;
   outline:2px solid transparent;
   transition:outline-color 0.25s;
 }
-.thumb.active img,
-.thumb.active .thumb-placeholder { outline-color:#fff; }
-.thumb-placeholder {
-  position:relative;
-  display:grid;
-  place-items:center;
-  background:radial-gradient(ellipse at center, #242424, #141414);
-}
-.thumb-placeholder::before,
-.thumb-placeholder::after { content:""; grid-area:1 / 1; }
-.thumb-placeholder::before {
-  width:2.5rem; height:2.5rem;
-  box-sizing:border-box;
-  border:1px solid #737373; border-radius:50%;
-}
-.thumb-placeholder::after {
-  border-block:0.36rem solid transparent;
-  border-left:0.55rem solid #eee;
-  margin-left:0.12rem;
-}
+.thumb.active img { outline-color:#fff; }
+.thumb-cover { width:100%; }
 .thumb-ai {
   position:absolute; top:0.65rem; right:0.65rem;
   padding:0.23rem 0.45rem;
@@ -317,6 +299,7 @@ body:has(#view-hero.active) footer { display:none; }
     aspect-ratio:16/9;
     object-fit:cover;
   }
+  .thumb-cover img { aspect-ratio:9/16; }
   /* фиксированная высота подписи — обложки больше не сдвигаются */
   .thumb-label {
     min-height:3.2em;
